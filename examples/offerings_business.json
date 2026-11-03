@@ -1,0 +1,1206 @@
+[
+  {
+    "section_id": "BA101-1-1",
+    "course_id": "BA101",
+    "term": 1,
+    "instructor": "예시 교수 1",
+    "room": "예시관 101",
+    "meetings": [
+      {
+        "day": "월",
+        "start": "09:00",
+        "end": "11:00"
+      }
+    ]
+  },
+  {
+    "section_id": "BA101-1-2",
+    "course_id": "BA101",
+    "term": 1,
+    "instructor": "예시 교수 1",
+    "room": "예시관 101",
+    "meetings": [
+      {
+        "day": "수",
+        "start": "13:00",
+        "end": "15:00"
+      }
+    ]
+  },
+  {
+    "section_id": "BA101-2-1",
+    "course_id": "BA101",
+    "term": 2,
+    "instructor": "예시 교수 1",
+    "room": "예시관 101",
+    "meetings": [
+      {
+        "day": "월",
+        "start": "09:00",
+        "end": "11:00"
+      }
+    ]
+  },
+  {
+    "section_id": "BA101-2-2",
+    "course_id": "BA101",
+    "term": 2,
+    "instructor": "예시 교수 1",
+    "room": "예시관 101",
+    "meetings": [
+      {
+        "day": "수",
+        "start": "13:00",
+        "end": "15:00"
+      }
+    ]
+  },
+  {
+    "section_id": "BA102-1-1",
+    "course_id": "BA102",
+    "term": 1,
+    "instructor": "예시 교수 2",
+    "room": "예시관 102",
+    "meetings": [
+      {
+        "day": "화",
+        "start": "09:00",
+        "end": "11:00"
+      }
+    ]
+  },
+  {
+    "section_id": "BA102-1-2",
+    "course_id": "BA102",
+    "term": 1,
+    "instructor": "예시 교수 2",
+    "room": "예시관 102",
+    "meetings": [
+      {
+        "day": "목",
+        "start": "13:00",
+        "end": "15:00"
+      }
+    ]
+  },
+  {
+    "section_id": "BA102-2-1",
+    "course_id": "BA102",
+    "term": 2,
+    "instructor": "예시 교수 2",
+    "room": "예시관 102",
+    "meetings": [
+      {
+        "day": "화",
+        "start": "09:00",
+        "end": "11:00"
+      }
+    ]
+  },
+  {
+    "section_id": "BA102-2-2",
+    "course_id": "BA102",
+    "term": 2,
+    "instructor": "예시 교수 2",
+    "room": "예시관 102",
+    "meetings": [
+      {
+        "day": "목",
+        "start": "13:00",
+        "end": "15:00"
+      }
+    ]
+  },
+  {
+    "section_id": "BA201-1-1",
+    "course_id": "BA201",
+    "term": 1,
+    "instructor": "예시 교수 3",
+    "room": "예시관 103",
+    "meetings": [
+      {
+        "day": "수",
+        "start": "09:00",
+        "end": "11:00"
+      }
+    ]
+  },
+  {
+    "section_id": "BA201-1-2",
+    "course_id": "BA201",
+    "term": 1,
+    "instructor": "예시 교수 3",
+    "room": "예시관 103",
+    "meetings": [
+      {
+        "day": "금",
+        "start": "13:00",
+        "end": "15:00"
+      }
+    ]
+  },
+  {
+    "section_id": "BA202-2-1",
+    "course_id": "BA202",
+    "term": 2,
+    "instructor": "예시 교수 4",
+    "room": "예시관 104",
+    "meetings": [
+      {
+        "day": "목",
+        "start": "09:00",
+        "end": "11:00"
+      }
+    ]
+  },
+  {
+    "section_id": "BA202-2-2",
+    "course_id": "BA202",
+    "term": 2,
+    "instructor": "예시 교수 4",
+    "room": "예시관 104",
+    "meetings": [
+      {
+        "day": "월",
+        "start": "13:00",
+        "end": "15:00"
+      }
+    ]
+  },
+  {
+    "section_id": "BA301-1-1",
+    "course_id": "BA301",
+    "term": 1,
+    "instructor": "예시 교수 5",
+    "room": "예시관 105",
+    "meetings": [
+      {
+        "day": "금",
+        "start": "09:00",
+        "end": "11:00"
+      }
+    ]
+  },
+  {
+    "section_id": "BA301-1-2",
+    "course_id": "BA301",
+    "term": 1,
+    "instructor": "예시 교수 5",
+    "room": "예시관 105",
+    "meetings": [
+      {
+        "day": "화",
+        "start": "13:00",
+        "end": "15:00"
+      }
+    ]
+  },
+  {
+    "section_id": "BA301-2-1",
+    "course_id": "BA301",
+    "term": 2,
+    "instructor": "예시 교수 5",
+    "room": "예시관 105",
+    "meetings": [
+      {
+        "day": "금",
+        "start": "09:00",
+        "end": "11:00"
+      }
+    ]
+  },
+  {
+    "section_id": "BA301-2-2",
+    "course_id": "BA301",
+    "term": 2,
+    "instructor": "예시 교수 5",
+    "room": "예시관 105",
+    "meetings": [
+      {
+        "day": "화",
+        "start": "13:00",
+        "end": "15:00"
+      }
+    ]
+  },
+  {
+    "section_id": "BA302-1-1",
+    "course_id": "BA302",
+    "term": 1,
+    "instructor": "예시 교수 6",
+    "room": "예시관 106",
+    "meetings": [
+      {
+        "day": "월",
+        "start": "11:00",
+        "end": "13:00"
+      }
+    ]
+  },
+  {
+    "section_id": "BA302-1-2",
+    "course_id": "BA302",
+    "term": 1,
+    "instructor": "예시 교수 6",
+    "room": "예시관 106",
+    "meetings": [
+      {
+        "day": "수",
+        "start": "15:00",
+        "end": "17:00"
+      }
+    ]
+  },
+  {
+    "section_id": "BA401-1-1",
+    "course_id": "BA401",
+    "term": 1,
+    "instructor": "예시 교수 7",
+    "room": "예시관 107",
+    "meetings": [
+      {
+        "day": "화",
+        "start": "11:00",
+        "end": "13:00"
+      }
+    ]
+  },
+  {
+    "section_id": "BA401-1-2",
+    "course_id": "BA401",
+    "term": 1,
+    "instructor": "예시 교수 7",
+    "room": "예시관 107",
+    "meetings": [
+      {
+        "day": "목",
+        "start": "15:00",
+        "end": "17:00"
+      }
+    ]
+  },
+  {
+    "section_id": "BA401-2-1",
+    "course_id": "BA401",
+    "term": 2,
+    "instructor": "예시 교수 7",
+    "room": "예시관 107",
+    "meetings": [
+      {
+        "day": "화",
+        "start": "11:00",
+        "end": "13:00"
+      }
+    ]
+  },
+  {
+    "section_id": "BA401-2-2",
+    "course_id": "BA401",
+    "term": 2,
+    "instructor": "예시 교수 7",
+    "room": "예시관 107",
+    "meetings": [
+      {
+        "day": "목",
+        "start": "15:00",
+        "end": "17:00"
+      }
+    ]
+  },
+  {
+    "section_id": "BA210-1-1",
+    "course_id": "BA210",
+    "term": 1,
+    "instructor": "예시 교수 8",
+    "room": "예시관 108",
+    "meetings": [
+      {
+        "day": "수",
+        "start": "11:00",
+        "end": "13:00"
+      }
+    ]
+  },
+  {
+    "section_id": "BA210-1-2",
+    "course_id": "BA210",
+    "term": 1,
+    "instructor": "예시 교수 8",
+    "room": "예시관 108",
+    "meetings": [
+      {
+        "day": "금",
+        "start": "15:00",
+        "end": "17:00"
+      }
+    ]
+  },
+  {
+    "section_id": "BA210-2-1",
+    "course_id": "BA210",
+    "term": 2,
+    "instructor": "예시 교수 8",
+    "room": "예시관 108",
+    "meetings": [
+      {
+        "day": "수",
+        "start": "11:00",
+        "end": "13:00"
+      }
+    ]
+  },
+  {
+    "section_id": "BA210-2-2",
+    "course_id": "BA210",
+    "term": 2,
+    "instructor": "예시 교수 8",
+    "room": "예시관 108",
+    "meetings": [
+      {
+        "day": "금",
+        "start": "15:00",
+        "end": "17:00"
+      }
+    ]
+  },
+  {
+    "section_id": "BA211-1-1",
+    "course_id": "BA211",
+    "term": 1,
+    "instructor": "예시 교수 9",
+    "room": "예시관 109",
+    "meetings": [
+      {
+        "day": "목",
+        "start": "11:00",
+        "end": "13:00"
+      }
+    ]
+  },
+  {
+    "section_id": "BA211-1-2",
+    "course_id": "BA211",
+    "term": 1,
+    "instructor": "예시 교수 9",
+    "room": "예시관 109",
+    "meetings": [
+      {
+        "day": "월",
+        "start": "15:00",
+        "end": "17:00"
+      }
+    ]
+  },
+  {
+    "section_id": "BA211-2-1",
+    "course_id": "BA211",
+    "term": 2,
+    "instructor": "예시 교수 9",
+    "room": "예시관 109",
+    "meetings": [
+      {
+        "day": "목",
+        "start": "11:00",
+        "end": "13:00"
+      }
+    ]
+  },
+  {
+    "section_id": "BA211-2-2",
+    "course_id": "BA211",
+    "term": 2,
+    "instructor": "예시 교수 9",
+    "room": "예시관 109",
+    "meetings": [
+      {
+        "day": "월",
+        "start": "15:00",
+        "end": "17:00"
+      }
+    ]
+  },
+  {
+    "section_id": "BA310-1-1",
+    "course_id": "BA310",
+    "term": 1,
+    "instructor": "예시 교수 10",
+    "room": "예시관 110",
+    "meetings": [
+      {
+        "day": "금",
+        "start": "11:00",
+        "end": "13:00"
+      }
+    ]
+  },
+  {
+    "section_id": "BA310-1-2",
+    "course_id": "BA310",
+    "term": 1,
+    "instructor": "예시 교수 10",
+    "room": "예시관 110",
+    "meetings": [
+      {
+        "day": "화",
+        "start": "15:00",
+        "end": "17:00"
+      }
+    ]
+  },
+  {
+    "section_id": "BA310-2-1",
+    "course_id": "BA310",
+    "term": 2,
+    "instructor": "예시 교수 10",
+    "room": "예시관 110",
+    "meetings": [
+      {
+        "day": "금",
+        "start": "11:00",
+        "end": "13:00"
+      }
+    ]
+  },
+  {
+    "section_id": "BA310-2-2",
+    "course_id": "BA310",
+    "term": 2,
+    "instructor": "예시 교수 10",
+    "room": "예시관 110",
+    "meetings": [
+      {
+        "day": "화",
+        "start": "15:00",
+        "end": "17:00"
+      }
+    ]
+  },
+  {
+    "section_id": "BA311-1-1",
+    "course_id": "BA311",
+    "term": 1,
+    "instructor": "예시 교수 11",
+    "room": "예시관 111",
+    "meetings": [
+      {
+        "day": "월",
+        "start": "13:00",
+        "end": "15:00"
+      }
+    ]
+  },
+  {
+    "section_id": "BA311-1-2",
+    "course_id": "BA311",
+    "term": 1,
+    "instructor": "예시 교수 11",
+    "room": "예시관 111",
+    "meetings": [
+      {
+        "day": "수",
+        "start": "17:00",
+        "end": "19:00"
+      }
+    ]
+  },
+  {
+    "section_id": "BA311-2-1",
+    "course_id": "BA311",
+    "term": 2,
+    "instructor": "예시 교수 11",
+    "room": "예시관 111",
+    "meetings": [
+      {
+        "day": "월",
+        "start": "13:00",
+        "end": "15:00"
+      }
+    ]
+  },
+  {
+    "section_id": "BA311-2-2",
+    "course_id": "BA311",
+    "term": 2,
+    "instructor": "예시 교수 11",
+    "room": "예시관 111",
+    "meetings": [
+      {
+        "day": "수",
+        "start": "17:00",
+        "end": "19:00"
+      }
+    ]
+  },
+  {
+    "section_id": "BA312-1-1",
+    "course_id": "BA312",
+    "term": 1,
+    "instructor": "예시 교수 12",
+    "room": "예시관 112",
+    "meetings": [
+      {
+        "day": "화",
+        "start": "13:00",
+        "end": "15:00"
+      }
+    ]
+  },
+  {
+    "section_id": "BA312-1-2",
+    "course_id": "BA312",
+    "term": 1,
+    "instructor": "예시 교수 12",
+    "room": "예시관 112",
+    "meetings": [
+      {
+        "day": "목",
+        "start": "17:00",
+        "end": "19:00"
+      }
+    ]
+  },
+  {
+    "section_id": "BA312-2-1",
+    "course_id": "BA312",
+    "term": 2,
+    "instructor": "예시 교수 12",
+    "room": "예시관 112",
+    "meetings": [
+      {
+        "day": "화",
+        "start": "13:00",
+        "end": "15:00"
+      }
+    ]
+  },
+  {
+    "section_id": "BA312-2-2",
+    "course_id": "BA312",
+    "term": 2,
+    "instructor": "예시 교수 12",
+    "room": "예시관 112",
+    "meetings": [
+      {
+        "day": "목",
+        "start": "17:00",
+        "end": "19:00"
+      }
+    ]
+  },
+  {
+    "section_id": "GE101-1-1",
+    "course_id": "GE101",
+    "term": 1,
+    "instructor": "예시 교수 13",
+    "room": "예시관 113",
+    "meetings": [
+      {
+        "day": "수",
+        "start": "13:00",
+        "end": "15:00"
+      }
+    ]
+  },
+  {
+    "section_id": "GE101-1-2",
+    "course_id": "GE101",
+    "term": 1,
+    "instructor": "예시 교수 13",
+    "room": "예시관 113",
+    "meetings": [
+      {
+        "day": "금",
+        "start": "17:00",
+        "end": "19:00"
+      }
+    ]
+  },
+  {
+    "section_id": "GE101-2-1",
+    "course_id": "GE101",
+    "term": 2,
+    "instructor": "예시 교수 13",
+    "room": "예시관 113",
+    "meetings": [
+      {
+        "day": "수",
+        "start": "13:00",
+        "end": "15:00"
+      }
+    ]
+  },
+  {
+    "section_id": "GE101-2-2",
+    "course_id": "GE101",
+    "term": 2,
+    "instructor": "예시 교수 13",
+    "room": "예시관 113",
+    "meetings": [
+      {
+        "day": "금",
+        "start": "17:00",
+        "end": "19:00"
+      }
+    ]
+  },
+  {
+    "section_id": "GE102-1-1",
+    "course_id": "GE102",
+    "term": 1,
+    "instructor": "예시 교수 14",
+    "room": "예시관 114",
+    "meetings": [
+      {
+        "day": "목",
+        "start": "13:00",
+        "end": "15:00"
+      }
+    ]
+  },
+  {
+    "section_id": "GE102-1-2",
+    "course_id": "GE102",
+    "term": 1,
+    "instructor": "예시 교수 14",
+    "room": "예시관 114",
+    "meetings": [
+      {
+        "day": "월",
+        "start": "17:00",
+        "end": "19:00"
+      }
+    ]
+  },
+  {
+    "section_id": "GE102-2-1",
+    "course_id": "GE102",
+    "term": 2,
+    "instructor": "예시 교수 14",
+    "room": "예시관 114",
+    "meetings": [
+      {
+        "day": "목",
+        "start": "13:00",
+        "end": "15:00"
+      }
+    ]
+  },
+  {
+    "section_id": "GE102-2-2",
+    "course_id": "GE102",
+    "term": 2,
+    "instructor": "예시 교수 14",
+    "room": "예시관 114",
+    "meetings": [
+      {
+        "day": "월",
+        "start": "17:00",
+        "end": "19:00"
+      }
+    ]
+  },
+  {
+    "section_id": "GE201-1-1",
+    "course_id": "GE201",
+    "term": 1,
+    "instructor": "예시 교수 15",
+    "room": "예시관 115",
+    "meetings": [
+      {
+        "day": "금",
+        "start": "13:00",
+        "end": "15:00"
+      }
+    ]
+  },
+  {
+    "section_id": "GE201-1-2",
+    "course_id": "GE201",
+    "term": 1,
+    "instructor": "예시 교수 15",
+    "room": "예시관 115",
+    "meetings": [
+      {
+        "day": "화",
+        "start": "17:00",
+        "end": "19:00"
+      }
+    ]
+  },
+  {
+    "section_id": "GE201-2-1",
+    "course_id": "GE201",
+    "term": 2,
+    "instructor": "예시 교수 15",
+    "room": "예시관 115",
+    "meetings": [
+      {
+        "day": "금",
+        "start": "13:00",
+        "end": "15:00"
+      }
+    ]
+  },
+  {
+    "section_id": "GE201-2-2",
+    "course_id": "GE201",
+    "term": 2,
+    "instructor": "예시 교수 15",
+    "room": "예시관 115",
+    "meetings": [
+      {
+        "day": "화",
+        "start": "17:00",
+        "end": "19:00"
+      }
+    ]
+  },
+  {
+    "section_id": "GE202-1-1",
+    "course_id": "GE202",
+    "term": 1,
+    "instructor": "예시 교수 16",
+    "room": "예시관 116",
+    "meetings": [
+      {
+        "day": "월",
+        "start": "15:00",
+        "end": "17:00"
+      }
+    ]
+  },
+  {
+    "section_id": "GE202-1-2",
+    "course_id": "GE202",
+    "term": 1,
+    "instructor": "예시 교수 16",
+    "room": "예시관 116",
+    "meetings": [
+      {
+        "day": "수",
+        "start": "09:00",
+        "end": "11:00"
+      }
+    ]
+  },
+  {
+    "section_id": "GE202-2-1",
+    "course_id": "GE202",
+    "term": 2,
+    "instructor": "예시 교수 16",
+    "room": "예시관 116",
+    "meetings": [
+      {
+        "day": "월",
+        "start": "15:00",
+        "end": "17:00"
+      }
+    ]
+  },
+  {
+    "section_id": "GE202-2-2",
+    "course_id": "GE202",
+    "term": 2,
+    "instructor": "예시 교수 16",
+    "room": "예시관 116",
+    "meetings": [
+      {
+        "day": "수",
+        "start": "09:00",
+        "end": "11:00"
+      }
+    ]
+  },
+  {
+    "section_id": "GE301-1-1",
+    "course_id": "GE301",
+    "term": 1,
+    "instructor": "예시 교수 17",
+    "room": "예시관 117",
+    "meetings": [
+      {
+        "day": "화",
+        "start": "15:00",
+        "end": "17:00"
+      }
+    ]
+  },
+  {
+    "section_id": "GE301-1-2",
+    "course_id": "GE301",
+    "term": 1,
+    "instructor": "예시 교수 17",
+    "room": "예시관 117",
+    "meetings": [
+      {
+        "day": "목",
+        "start": "09:00",
+        "end": "11:00"
+      }
+    ]
+  },
+  {
+    "section_id": "GE301-2-1",
+    "course_id": "GE301",
+    "term": 2,
+    "instructor": "예시 교수 17",
+    "room": "예시관 117",
+    "meetings": [
+      {
+        "day": "화",
+        "start": "15:00",
+        "end": "17:00"
+      }
+    ]
+  },
+  {
+    "section_id": "GE301-2-2",
+    "course_id": "GE301",
+    "term": 2,
+    "instructor": "예시 교수 17",
+    "room": "예시관 117",
+    "meetings": [
+      {
+        "day": "목",
+        "start": "09:00",
+        "end": "11:00"
+      }
+    ]
+  },
+  {
+    "section_id": "GE302-1-1",
+    "course_id": "GE302",
+    "term": 1,
+    "instructor": "예시 교수 18",
+    "room": "예시관 118",
+    "meetings": [
+      {
+        "day": "수",
+        "start": "15:00",
+        "end": "17:00"
+      }
+    ]
+  },
+  {
+    "section_id": "GE302-1-2",
+    "course_id": "GE302",
+    "term": 1,
+    "instructor": "예시 교수 18",
+    "room": "예시관 118",
+    "meetings": [
+      {
+        "day": "금",
+        "start": "09:00",
+        "end": "11:00"
+      }
+    ]
+  },
+  {
+    "section_id": "GE302-2-1",
+    "course_id": "GE302",
+    "term": 2,
+    "instructor": "예시 교수 18",
+    "room": "예시관 118",
+    "meetings": [
+      {
+        "day": "수",
+        "start": "15:00",
+        "end": "17:00"
+      }
+    ]
+  },
+  {
+    "section_id": "GE302-2-2",
+    "course_id": "GE302",
+    "term": 2,
+    "instructor": "예시 교수 18",
+    "room": "예시관 118",
+    "meetings": [
+      {
+        "day": "금",
+        "start": "09:00",
+        "end": "11:00"
+      }
+    ]
+  },
+  {
+    "section_id": "GE401-1-1",
+    "course_id": "GE401",
+    "term": 1,
+    "instructor": "예시 교수 19",
+    "room": "예시관 119",
+    "meetings": [
+      {
+        "day": "목",
+        "start": "15:00",
+        "end": "17:00"
+      }
+    ]
+  },
+  {
+    "section_id": "GE401-1-2",
+    "course_id": "GE401",
+    "term": 1,
+    "instructor": "예시 교수 19",
+    "room": "예시관 119",
+    "meetings": [
+      {
+        "day": "월",
+        "start": "09:00",
+        "end": "11:00"
+      }
+    ]
+  },
+  {
+    "section_id": "GE401-2-1",
+    "course_id": "GE401",
+    "term": 2,
+    "instructor": "예시 교수 19",
+    "room": "예시관 119",
+    "meetings": [
+      {
+        "day": "목",
+        "start": "15:00",
+        "end": "17:00"
+      }
+    ]
+  },
+  {
+    "section_id": "GE401-2-2",
+    "course_id": "GE401",
+    "term": 2,
+    "instructor": "예시 교수 19",
+    "room": "예시관 119",
+    "meetings": [
+      {
+        "day": "월",
+        "start": "09:00",
+        "end": "11:00"
+      }
+    ]
+  },
+  {
+    "section_id": "GE402-1-1",
+    "course_id": "GE402",
+    "term": 1,
+    "instructor": "예시 교수 20",
+    "room": "예시관 120",
+    "meetings": [
+      {
+        "day": "금",
+        "start": "15:00",
+        "end": "17:00"
+      }
+    ]
+  },
+  {
+    "section_id": "GE402-1-2",
+    "course_id": "GE402",
+    "term": 1,
+    "instructor": "예시 교수 20",
+    "room": "예시관 120",
+    "meetings": [
+      {
+        "day": "화",
+        "start": "09:00",
+        "end": "11:00"
+      }
+    ]
+  },
+  {
+    "section_id": "GE402-2-1",
+    "course_id": "GE402",
+    "term": 2,
+    "instructor": "예시 교수 20",
+    "room": "예시관 120",
+    "meetings": [
+      {
+        "day": "금",
+        "start": "15:00",
+        "end": "17:00"
+      }
+    ]
+  },
+  {
+    "section_id": "GE402-2-2",
+    "course_id": "GE402",
+    "term": 2,
+    "instructor": "예시 교수 20",
+    "room": "예시관 120",
+    "meetings": [
+      {
+        "day": "화",
+        "start": "09:00",
+        "end": "11:00"
+      }
+    ]
+  },
+  {
+    "section_id": "GE501-1-1",
+    "course_id": "GE501",
+    "term": 1,
+    "instructor": "예시 교수 21",
+    "room": "예시관 121",
+    "meetings": [
+      {
+        "day": "월",
+        "start": "17:00",
+        "end": "19:00"
+      }
+    ]
+  },
+  {
+    "section_id": "GE501-1-2",
+    "course_id": "GE501",
+    "term": 1,
+    "instructor": "예시 교수 21",
+    "room": "예시관 121",
+    "meetings": [
+      {
+        "day": "수",
+        "start": "11:00",
+        "end": "13:00"
+      }
+    ]
+  },
+  {
+    "section_id": "GE501-2-1",
+    "course_id": "GE501",
+    "term": 2,
+    "instructor": "예시 교수 21",
+    "room": "예시관 121",
+    "meetings": [
+      {
+        "day": "월",
+        "start": "17:00",
+        "end": "19:00"
+      }
+    ]
+  },
+  {
+    "section_id": "GE501-2-2",
+    "course_id": "GE501",
+    "term": 2,
+    "instructor": "예시 교수 21",
+    "room": "예시관 121",
+    "meetings": [
+      {
+        "day": "수",
+        "start": "11:00",
+        "end": "13:00"
+      }
+    ]
+  },
+  {
+    "section_id": "GE502-1-1",
+    "course_id": "GE502",
+    "term": 1,
+    "instructor": "예시 교수 22",
+    "room": "예시관 122",
+    "meetings": [
+      {
+        "day": "화",
+        "start": "17:00",
+        "end": "19:00"
+      }
+    ]
+  },
+  {
+    "section_id": "GE502-1-2",
+    "course_id": "GE502",
+    "term": 1,
+    "instructor": "예시 교수 22",
+    "room": "예시관 122",
+    "meetings": [
+      {
+        "day": "목",
+        "start": "11:00",
+        "end": "13:00"
+      }
+    ]
+  },
+  {
+    "section_id": "GE502-2-1",
+    "course_id": "GE502",
+    "term": 2,
+    "instructor": "예시 교수 22",
+    "room": "예시관 122",
+    "meetings": [
+      {
+        "day": "화",
+        "start": "17:00",
+        "end": "19:00"
+      }
+    ]
+  },
+  {
+    "section_id": "GE502-2-2",
+    "course_id": "GE502",
+    "term": 2,
+    "instructor": "예시 교수 22",
+    "room": "예시관 122",
+    "meetings": [
+      {
+        "day": "목",
+        "start": "11:00",
+        "end": "13:00"
+      }
+    ]
+  },
+  {
+    "section_id": "EL101-1-1",
+    "course_id": "EL101",
+    "term": 1,
+    "instructor": "예시 교수 23",
+    "room": "예시관 123",
+    "meetings": [
+      {
+        "day": "수",
+        "start": "17:00",
+        "end": "19:00"
+      }
+    ]
+  },
+  {
+    "section_id": "EL101-1-2",
+    "course_id": "EL101",
+    "term": 1,
+    "instructor": "예시 교수 23",
+    "room": "예시관 123",
+    "meetings": [
+      {
+        "day": "금",
+        "start": "11:00",
+        "end": "13:00"
+      }
+    ]
+  },
+  {
+    "section_id": "EL101-2-1",
+    "course_id": "EL101",
+    "term": 2,
+    "instructor": "예시 교수 23",
+    "room": "예시관 123",
+    "meetings": [
+      {
+        "day": "수",
+        "start": "17:00",
+        "end": "19:00"
+      }
+    ]
+  },
+  {
+    "section_id": "EL101-2-2",
+    "course_id": "EL101",
+    "term": 2,
+    "instructor": "예시 교수 23",
+    "room": "예시관 123",
+    "meetings": [
+      {
+        "day": "금",
+        "start": "11:00",
+        "end": "13:00"
+      }
+    ]
+  }
+]

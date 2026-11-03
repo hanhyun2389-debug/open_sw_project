@@ -1,0 +1,308 @@
+{
+  "department": "경영학과",
+  "cohort": "2024학번 (가상 예시)",
+  "total_credits": 130,
+  "category_minimums": {
+    "전공필수": 21,
+    "전공선택": 39,
+    "교양": 30
+  },
+  "area_minimums": {
+    "인문·소통": 6,
+    "사회·윤리": 3,
+    "과학·융합": 3,
+    "글로벌·언어": 6,
+    "예술·체육": 3
+  },
+  "required_courses": [
+    "BA101",
+    "BA102",
+    "BA201",
+    "BA202",
+    "BA301",
+    "BA302",
+    "BA401"
+  ],
+  "catalog": [
+    {
+      "id": "BA101",
+      "name": "경영학 원론",
+      "category": "전공필수",
+      "credits": 3,
+      "area": "",
+      "terms": [
+        1,
+        2
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "BA102",
+      "name": "경제학 원론",
+      "category": "전공필수",
+      "credits": 3,
+      "area": "",
+      "terms": [
+        1,
+        2
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "BA201",
+      "name": "회계 원리",
+      "category": "전공필수",
+      "credits": 3,
+      "area": "",
+      "terms": [
+        1
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "BA202",
+      "name": "마케팅 관리",
+      "category": "전공필수",
+      "credits": 3,
+      "area": "",
+      "terms": [
+        2
+      ],
+      "prerequisites": [
+        "BA101"
+      ]
+    },
+    {
+      "id": "BA301",
+      "name": "재무 관리",
+      "category": "전공필수",
+      "credits": 3,
+      "area": "",
+      "terms": [
+        1,
+        2
+      ],
+      "prerequisites": [
+        "BA201"
+      ]
+    },
+    {
+      "id": "BA302",
+      "name": "조직 행동",
+      "category": "전공필수",
+      "credits": 3,
+      "area": "",
+      "terms": [
+        1
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "BA401",
+      "name": "경영 전략",
+      "category": "전공필수",
+      "credits": 3,
+      "area": "",
+      "terms": [
+        1,
+        2
+      ],
+      "prerequisites": [
+        "BA301"
+      ]
+    },
+    {
+      "id": "BA210",
+      "name": "소비자 행동",
+      "category": "전공선택",
+      "credits": 3,
+      "area": "",
+      "terms": [
+        1,
+        2
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "BA211",
+      "name": "비즈니스 데이터 분석",
+      "category": "전공선택",
+      "credits": 3,
+      "area": "",
+      "terms": [
+        1,
+        2
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "BA310",
+      "name": "인적자원 관리",
+      "category": "전공선택",
+      "credits": 3,
+      "area": "",
+      "terms": [
+        1,
+        2
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "BA311",
+      "name": "국제 경영",
+      "category": "전공선택",
+      "credits": 3,
+      "area": "",
+      "terms": [
+        1,
+        2
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "BA312",
+      "name": "서비스 운영",
+      "category": "전공선택",
+      "credits": 3,
+      "area": "",
+      "terms": [
+        1,
+        2
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "GE101",
+      "name": "논리적 글쓰기",
+      "category": "교양",
+      "credits": 3,
+      "area": "인문·소통",
+      "terms": [
+        1,
+        2
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "GE102",
+      "name": "철학과 삶",
+      "category": "교양",
+      "credits": 3,
+      "area": "인문·소통",
+      "terms": [
+        1,
+        2
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "GE201",
+      "name": "사회와 윤리",
+      "category": "교양",
+      "credits": 3,
+      "area": "사회·윤리",
+      "terms": [
+        1,
+        2
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "GE202",
+      "name": "디지털 시민과 법",
+      "category": "교양",
+      "credits": 3,
+      "area": "사회·윤리",
+      "terms": [
+        1,
+        2
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "GE301",
+      "name": "과학기술과 미래",
+      "category": "교양",
+      "credits": 3,
+      "area": "과학·융합",
+      "terms": [
+        1,
+        2
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "GE302",
+      "name": "기후와 지속가능성",
+      "category": "교양",
+      "credits": 3,
+      "area": "과학·융합",
+      "terms": [
+        1,
+        2
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "GE401",
+      "name": "실용영어",
+      "category": "교양",
+      "credits": 3,
+      "area": "글로벌·언어",
+      "terms": [
+        1,
+        2
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "GE402",
+      "name": "세계문화의 이해",
+      "category": "교양",
+      "credits": 3,
+      "area": "글로벌·언어",
+      "terms": [
+        1,
+        2
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "GE501",
+      "name": "예술의 이해",
+      "category": "교양",
+      "credits": 3,
+      "area": "예술·체육",
+      "terms": [
+        1,
+        2
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "GE502",
+      "name": "생활 스포츠",
+      "category": "교양",
+      "credits": 3,
+      "area": "예술·체육",
+      "terms": [
+        1,
+        2
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "EL101",
+      "name": "창업 입문",
+      "category": "일반선택",
+      "credits": 3,
+      "area": "",
+      "terms": [
+        1,
+        2
+      ],
+      "prerequisites": []
+    }
+  ],
+  "notes": "실제 학교 규정이 아닌 시연용 요건입니다. 예시 과목 목록은 일부만 포함하므로 전체 졸업 계획에는 실제 전체 목록을 등록하세요."
+}

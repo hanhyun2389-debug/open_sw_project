@@ -1,0 +1,314 @@
+{
+  "department": "컴퓨터공학과",
+  "cohort": "2024학번 (가상 예시)",
+  "total_credits": 130,
+  "category_minimums": {
+    "전공필수": 21,
+    "전공선택": 39,
+    "교양": 30
+  },
+  "area_minimums": {
+    "인문·소통": 6,
+    "사회·윤리": 3,
+    "과학·융합": 3,
+    "글로벌·언어": 6,
+    "예술·체육": 3
+  },
+  "required_courses": [
+    "CS101",
+    "CS102",
+    "CS201",
+    "CS202",
+    "CS301",
+    "CS302",
+    "CS401"
+  ],
+  "catalog": [
+    {
+      "id": "CS101",
+      "name": "프로그래밍 기초",
+      "category": "전공필수",
+      "credits": 3,
+      "area": "",
+      "terms": [
+        1,
+        2
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "CS102",
+      "name": "이산수학",
+      "category": "전공필수",
+      "credits": 3,
+      "area": "",
+      "terms": [
+        1
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "CS201",
+      "name": "자료구조",
+      "category": "전공필수",
+      "credits": 3,
+      "area": "",
+      "terms": [
+        1
+      ],
+      "prerequisites": [
+        "CS101"
+      ]
+    },
+    {
+      "id": "CS202",
+      "name": "컴퓨터구조",
+      "category": "전공필수",
+      "credits": 3,
+      "area": "",
+      "terms": [
+        2
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "CS301",
+      "name": "알고리즘",
+      "category": "전공필수",
+      "credits": 3,
+      "area": "",
+      "terms": [
+        2
+      ],
+      "prerequisites": [
+        "CS201"
+      ]
+    },
+    {
+      "id": "CS302",
+      "name": "운영체제",
+      "category": "전공필수",
+      "credits": 3,
+      "area": "",
+      "terms": [
+        1
+      ],
+      "prerequisites": [
+        "CS202"
+      ]
+    },
+    {
+      "id": "CS401",
+      "name": "캡스톤 디자인",
+      "category": "전공필수",
+      "credits": 3,
+      "area": "",
+      "terms": [
+        1,
+        2
+      ],
+      "prerequisites": [
+        "CS301"
+      ]
+    },
+    {
+      "id": "CS210",
+      "name": "데이터베이스",
+      "category": "전공선택",
+      "credits": 3,
+      "area": "",
+      "terms": [
+        1,
+        2
+      ],
+      "prerequisites": [
+        "CS101"
+      ]
+    },
+    {
+      "id": "CS211",
+      "name": "웹 프로그래밍",
+      "category": "전공선택",
+      "credits": 3,
+      "area": "",
+      "terms": [
+        1,
+        2
+      ],
+      "prerequisites": [
+        "CS101"
+      ]
+    },
+    {
+      "id": "CS310",
+      "name": "인공지능 입문",
+      "category": "전공선택",
+      "credits": 3,
+      "area": "",
+      "terms": [
+        1,
+        2
+      ],
+      "prerequisites": [
+        "CS201"
+      ]
+    },
+    {
+      "id": "CS311",
+      "name": "컴퓨터 네트워크",
+      "category": "전공선택",
+      "credits": 3,
+      "area": "",
+      "terms": [
+        1,
+        2
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "CS312",
+      "name": "소프트웨어 공학",
+      "category": "전공선택",
+      "credits": 3,
+      "area": "",
+      "terms": [
+        1,
+        2
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "GE101",
+      "name": "논리적 글쓰기",
+      "category": "교양",
+      "credits": 3,
+      "area": "인문·소통",
+      "terms": [
+        1,
+        2
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "GE102",
+      "name": "철학과 삶",
+      "category": "교양",
+      "credits": 3,
+      "area": "인문·소통",
+      "terms": [
+        1,
+        2
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "GE201",
+      "name": "사회와 윤리",
+      "category": "교양",
+      "credits": 3,
+      "area": "사회·윤리",
+      "terms": [
+        1,
+        2
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "GE202",
+      "name": "디지털 시민과 법",
+      "category": "교양",
+      "credits": 3,
+      "area": "사회·윤리",
+      "terms": [
+        1,
+        2
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "GE301",
+      "name": "과학기술과 미래",
+      "category": "교양",
+      "credits": 3,
+      "area": "과학·융합",
+      "terms": [
+        1,
+        2
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "GE302",
+      "name": "기후와 지속가능성",
+      "category": "교양",
+      "credits": 3,
+      "area": "과학·융합",
+      "terms": [
+        1,
+        2
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "GE401",
+      "name": "실용영어",
+      "category": "교양",
+      "credits": 3,
+      "area": "글로벌·언어",
+      "terms": [
+        1,
+        2
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "GE402",
+      "name": "세계문화의 이해",
+      "category": "교양",
+      "credits": 3,
+      "area": "글로벌·언어",
+      "terms": [
+        1,
+        2
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "GE501",
+      "name": "예술의 이해",
+      "category": "교양",
+      "credits": 3,
+      "area": "예술·체육",
+      "terms": [
+        1,
+        2
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "GE502",
+      "name": "생활 스포츠",
+      "category": "교양",
+      "credits": 3,
+      "area": "예술·체육",
+      "terms": [
+        1,
+        2
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "EL101",
+      "name": "창업 입문",
+      "category": "일반선택",
+      "credits": 3,
+      "area": "",
+      "terms": [
+        1,
+        2
+      ],
+      "prerequisites": []
+    }
+  ],
+  "notes": "실제 학교 규정이 아닌 시연용 요건입니다. 예시 과목 목록은 일부만 포함하므로 전체 졸업 계획에는 실제 전체 목록을 등록하세요."
+}
