@@ -1,10 +1,20 @@
 [theme]
-base = "light"
+font = "sans serif"
+
+[theme.light]
 primaryColor = "#0D8075"
 backgroundColor = "#F8FAFC"
 secondaryBackgroundColor = "#EDF3F5"
 textColor = "#182D40"
-font = "sans serif"
+borderColor = "#CBD5E1"
+
+[theme.dark]
+primaryColor = "#0B756B"
+backgroundColor = "#111B25"
+secondaryBackgroundColor = "#1C2A36"
+textColor = "#E5EEF4"
+borderColor = "#3D5263"
+linkColor = "#65D6C5"
 
 [server]
 headless = true

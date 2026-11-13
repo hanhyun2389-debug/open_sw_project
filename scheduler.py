@@ -1,8 +1,10 @@
 """Bounded exhaustive search over sections. Hard constraints are never relaxed."""
 import math
 import re
+import unicodedata
 
 DAYS = ['월', '화', '수', '목', '금']
+MAJOR_CATEGORIES = {'전공필수', '전공선택'}
 
 
 def minutes(value):
@@ -26,7 +28,7 @@ def validate_offerings(rows, catalog):
             raise ValueError(f"미등록 과목: {row['course_id']}")
         if type(row['term']) is not int or row['term'] not in (1, 2):
             raise ValueError('강좌 학기는 1 또는 2여야 합니다.')
-        if not isinstance(row['meetings'], list) or not row['meetings']:
+        if not isinstance(row['meetings'], list) or (not row['meetings'] and row.get('virtual') is not True):
             raise ValueError('분반에 하나 이상의 수업 시간이 필요합니다.')
         checked = []
         for m in row['meetings']:
@@ -59,20 +61,36 @@ def parse_preferences(text, catalog=None, offerings=()):
         values['min_free_days'] = 1
     if '공강' in text:
         values['prefer_free'] = True
-    if re.search(r'중(?:에서)?\s*(?:1\s*개|한\s*개|하나)', text):
+    one_of = re.search(r'중(?:에서)?\s*(?:1\s*개|한\s*개|하나)', text)
+    def compact_name(value):
+        return re.sub(r'\s+', '', unicodedata.normalize('NFKC', value).casefold())
+    compact = compact_name(text.replace('\n', ';'))
+    named_one = re.search(r'(?:1개|한개|하나|1과목|한과목)만(?:포함|넣|듣)', compact)
+    if one_of or named_one:
         if catalog is None:
             raise ValueError('과목 선택 조건을 해석하려면 과목 목록이 필요합니다.')
         matched = set()
-        compact = re.sub(r'\s+', '', text)
-        for cid, c in catalog.items():
-            name = re.sub(r'\s+', '', c['name'])
-            if re.search(re.escape(name) + r'(?=$|[^\w]|중|과|와)', compact) or re.search(r'(?<!\w)' + re.escape(cid) + r'(?!\w)', text):
-                matched.add(cid)
-        for section in offerings:
-            if re.search(r'(?<![\w])' + re.escape(section['section_id']) + r'(?![\w])', text):
-                matched.add(section['course_id'])
-        if len(matched) < 2:
-            raise ValueError('“중 하나” 조건의 과목을 두 개 이상 찾지 못했습니다. 정확한 과목명 또는 괄호 안 수강번호를 입력하세요.')
+        if one_of:
+            for cid, c in catalog.items():
+                name = compact_name(c['name'])
+                if re.search(re.escape(name) + r'(?=$|[^\w]|중|과|와)', compact) or re.search(r'(?<!\w)' + re.escape(cid) + r'(?!\w)', text):
+                    matched.add(cid)
+            for section in offerings:
+                if re.search(r'(?<!\w)' + re.escape(section['section_id']) + r'(?!\w)', text):
+                    matched.add(section['course_id'])
+            if len(matched) < 2:
+                raise ValueError('“중 하나” 조건의 과목을 두 개 이상 찾지 못했습니다. 정확한 과목명 또는 괄호 안 수강번호를 입력하세요.')
+        else:
+            subject = re.split(r'[,;]', compact[:named_one.start()])[-1].lstrip('"“”\'')
+            matches = {}
+            for cid, c in catalog.items():
+                name = compact_name(c['name'])
+                if re.fullmatch(re.escape(name) + r'["“”\']?(?:수업|강좌|과목)?(?:은|는|을|를)?', subject):
+                    matches[cid] = len(name)
+            if not matches:
+                raise ValueError('“한 개만 포함” 조건에 해당하는 강좌를 찾지 못했습니다. 엑셀의 과목명을 확인해주세요.')
+            longest = max(matches.values())
+            matched = {cid for cid, length in matches.items() if length == longest}
         values['exactly_one_groups'] = [sorted(matched)]
     return values
 
@@ -80,7 +98,8 @@ def parse_preferences(text, catalog=None, offerings=()):
 def solve(rules, offerings, remaining_required, completed, total_remaining, major_remaining,
           target=18, term=1, max_daily=3, min_free_days=1, off_days=(),
           prefer_free=True, earliest='09:00', latest='18:00', must_include=(), node_limit=200000,
-          minimum_credits=0, candidate_ids=None, exactly_one_groups=()):
+          minimum_credits=0, candidate_ids=None, exactly_one_groups=(), mixed_schedule=False,
+          liberal_count=None):
     catalog = {c['id']: c for c in rules['catalog']}
     validate_offerings(offerings, catalog)
     for label, value in [('남은 총학점', total_remaining), ('남은 전공필수 학점', major_remaining), ('목표 학점', target)]:
@@ -117,12 +136,17 @@ def solve(rules, offerings, remaining_required, completed, total_remaining, majo
         raise ValueError('등록되지 않은 추천 후보입니다.')
     if not must_include <= candidates:
         raise ValueError('반드시 포함할 과목을 추천 후보에도 추가하세요.')
+    if liberal_count is not None and (type(liberal_count) is not int or liberal_count < 0):
+        raise ValueError('교양 과목 수는 0 이상의 정수여야 합니다.')
     choice_groups = [set(group) for group in exactly_one_groups]
     for group in choice_groups:
-        if len(group) < 2 or not group <= catalog.keys():
-            raise ValueError('하나만 선택할 그룹에 등록된 과목을 두 개 이상 지정하세요.')
+        if not group or not group <= catalog.keys():
+            raise ValueError('하나만 선택할 그룹에 등록된 과목을 지정하세요.')
         if len(group & must_include) > 1:
             raise ValueError('하나만 선택할 그룹의 여러 과목을 동시에 반드시 포함하도록 지정했습니다.')
+    by_course = {}
+    for section in offerings:
+        by_course.setdefault(section['course_id'], []).append(section)
     groups, excluded = {}, []
     for cid, c in catalog.items():
         if cid in completed or cid not in candidates:
@@ -134,8 +158,8 @@ def solve(rules, offerings, remaining_required, completed, total_remaining, majo
         if missing:
             reasons.append('선수 미이수: ' + ', '.join(catalog[p]['name'] for p in sorted(missing)))
         sections = []
-        for s in offerings:
-            if s['course_id'] != cid or (term is not None and s['term'] != term):
+        for s in by_course.get(cid, ()):
+            if term is not None and s['term'] != term:
                 continue
             if any(m['day'] in off_days or minutes(m['start']) < lo or minutes(m['end']) > hi for m in s['meetings']):
                 continue
@@ -149,11 +173,26 @@ def solve(rules, offerings, remaining_required, completed, total_remaining, majo
     order = sorted(groups, key=lambda cid: (cid not in must_include, cid not in remaining_required, catalog[cid]['category'] != '전공필수', cid))
     suffix_required = [0] * (len(order) + 1)
     suffix_credits = [0] * (len(order) + 1)
+    suffix_liberal = [0] * (len(order) + 1)
+    positions = {cid: i for i, cid in enumerate(order)}
+    last_choices = [max((positions.get(cid, -1) for cid in group)) for group in choice_groups]
+    course_kinds = {
+        cid: '전공' if catalog[cid]['category'] in MAJOR_CATEGORIES else catalog[cid]['category']
+        for cid in order
+    }
+    # Reserve enough credits for each missing kind, including before reaching a leaf.
+    mixed_kinds = ('전공', '교양') if mixed_schedule else ()
+    cheapest = {kind: [math.inf] * (len(order) + 1) for kind in mixed_kinds}
     for i in range(len(order) - 1, -1, -1):
-        suffix_required[i] = suffix_required[i + 1] + (order[i] in remaining_required)
-        suffix_credits[i] = suffix_credits[i + 1] + float(catalog[order[i]]['credits'])
+        cid = order[i]
+        credits = float(catalog[cid]['credits'])
+        suffix_required[i] = suffix_required[i + 1] + (cid in remaining_required)
+        suffix_credits[i] = suffix_credits[i + 1] + credits
+        suffix_liberal[i] = suffix_liberal[i + 1] + (course_kinds[cid] == '교양')
+        for kind in mixed_kinds:
+            cheapest[kind][i] = min(cheapest[kind][i + 1], credits) if course_kinds[cid] == kind else cheapest[kind][i + 1]
     best, nodes, truncated = [], 0, False
-    def search(i, selected, credits, req_count, major, occupied, day_courses):
+    def search(i, selected, credits, req_count, major, liberal, occupied, day_courses):
         nonlocal nodes, truncated, best
         if nodes >= node_limit:
             truncated = True
@@ -161,10 +200,18 @@ def solve(rules, offerings, remaining_required, completed, total_remaining, majo
         nodes += 1
         if credits + suffix_credits[i] < minimum_credits:
             return
+        if liberal_count is not None and not liberal <= liberal_count <= liberal + suffix_liberal[i]:
+            return
+        selected_ids = {s['course_id'] for s in selected}
+        if any(i > last and not group & selected_ids for group, last in zip(choice_groups, last_choices)):
+            return
+        if mixed_schedule:
+            selected_kinds = {course_kinds[s['course_id']] for s in selected}
+            if credits + sum(cheapest[kind][i] for kind in mixed_kinds if kind not in selected_kinds) > cap:
+                return
         if len(best) >= 3 and req_count + suffix_required[i] < best[-1]['score'][0]:
             return
         if i == len(order):
-            selected_ids = {s['course_id'] for s in selected}
             if not must_include <= selected_ids or credits < minimum_credits:
                 return
             if any(len(group & selected_ids) != 1 for group in choice_groups):
@@ -172,7 +219,7 @@ def solve(rules, offerings, remaining_required, completed, total_remaining, majo
             days = [d for d in DAYS if occupied.get(d)]
             gaps = sum(max(b for a, b in occupied[d]) - min(a for a, b in occupied[d]) - sum(b - a for a, b in occupied[d]) for d in days)
             score = (req_count, min(major, major_remaining), -len(days) if prefer_free else 0, -gaps, credits)
-            item = dict(sections=list(selected), credits=credits, required_count=req_count,
+            item = dict(sections=list(selected), credits=credits, required_count=req_count, liberal_count=liberal,
                         major_credits=major, free_days=[d for d in DAYS if d not in days], gaps=gaps, score=score)
             best.append(item)
             best.sort(key=lambda x: x['score'], reverse=True)
@@ -181,7 +228,6 @@ def solve(rules, offerings, remaining_required, completed, total_remaining, majo
         cid = order[i]
         c = catalog[cid]
         cr = float(c['credits'])
-        selected_ids = {s['course_id'] for s in selected}
         exclusive_conflict = any(cid in group and group & selected_ids for group in choice_groups)
         if credits + cr <= cap and not exclusive_conflict:
             for s in groups[cid]:
@@ -202,12 +248,13 @@ def solve(rules, offerings, remaining_required, completed, total_remaining, majo
                 if len(new_occupied) > 5 - min_free_days:
                     continue
                 children.append((i + 1, selected + [s], credits + cr, req_count + (cid in remaining_required),
-                       major + (cr if c['category'] == '전공필수' else 0), new_occupied, new_counts))
+                       major + (cr if c['category'] == '전공필수' else 0),
+                       liberal + (c['category'] == '교양'), new_occupied, new_counts))
         if cid not in must_include:
-            children.append((i + 1, selected, credits, req_count, major, occupied, day_courses))
+            children.append((i + 1, selected, credits, req_count, major, liberal, occupied, day_courses))
         stack.extend(reversed(children))
     # Iterative DFS supports thousands of uploaded courses without a Python recursion limit.
-    stack = [(0, [], 0, 0, 0, {}, {})]
+    stack = [(0, [], 0, 0, 0, 0, {}, {})]
     while stack:
         if nodes >= node_limit:
             truncated = True
